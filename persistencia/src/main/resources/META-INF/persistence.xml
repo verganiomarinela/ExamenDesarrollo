@@ -8,8 +8,7 @@
 
 
         <!-- Declaración manual de entidades -->
-        <class>mx.examen.entity.Alumno</class>
-        <class>mx.examen.entity.Usuario</class>
+        <class>mx.examen.entity.UnidadAprendizaje</class>
 
 
         <properties>

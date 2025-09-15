@@ -1,57 +1,61 @@
-<?xml version='1.0' encoding='UTF-8' ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml"
       xmlns:h="http://xmlns.jcp.org/jsf/html"
-      xmlns:f="http://xmlns.jcp.org/jsf/core"
       xmlns:p="http://primefaces.org/ui">
-    <h:head>
-        <title>Facelet Title</title>
-    </h:head>
-    <h:body>
-        <p:panelGrid class="txt">
-            <f:facet name="header">  
-                <p:row>
-                    <p:column colspan="7"><p:graphicImage url="resources/user.png" class="logo"/></p:column>
-                </p:row>
-            </f:facet>
-            <p:row>
-                <p:column styleClass="celda">Nombre:</p:column>
-                <p:column><h:outputText value="#{loginUI.usuario.idAlumno.nombre}" /></p:column>
-            </p:row>
-            <p:row>
-                <p:column styleClass="celda">Apellido:</p:column>
-                <p:column><h:outputText value="#{loginUI.usuario.idAlumno.apellidos}" /></p:column>
-            </p:row>
-            <p:row>
-                <p:column styleClass="celda">Matricula:</p:column>
-                <p:column><h:outputText value="#{loginUI.usuario.idAlumno.matricula}" /></p:column>
-            </p:row>
-        </p:panelGrid>
-    </h:body>
+<h:head>
+    <title>Menú Principal</title>
     <style>
-        .logo{
-            width: 170px;
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
         }
-        .celda{
-            width: 25%;
-            background-color: #089b4d;
-            color:white;
+        .button-container {
+            width: 300px;
+            margin: 50px auto 0 auto;
         }
-        .txt{
-                position: absolute;
-                top:0;
-                bottom: 0;
-                left: 0;
-                right: 0;
-                height: 35%;
-                width: 25%;
-                padding: 25px;
-                margin: auto;
-                background: white;
-                border-radius: 5px;
-                box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-            
+        .btn-full {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #28a745;
+            color: white;
+            padding: 12px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .btn-full:hover {
+            background-color: #218838;
         }
     </style>
+</h:head>
+<h:body>
+    <h1>Bienvenido al Sistema de Consulta</h1>
+
+    <div class="button-container">
+        <!-- Styled link to unidades.xhtml -->
+        <h:link value="Ver Unidades de Aprendizaje" outcome="unidades.xhtml" styleClass="btn-full" />
+    </div>
+</h:body>
 </html>
+
+
+        <!--<?xml version="1.0" encoding="UTF-8" ?>
+        <!DOCTYPE html>
+        <html xmlns="http://www.w3.org/1999/xhtml"
+              xmlns:h="http://xmlns.jcp.org/jsf/html"
+              xmlns:p="http://primefaces.org/ui">
+        <h:head>
+            <title>Menú Principal</title>
+        </h:head>
+        <h:body>
+            <h1 style="text-align:center;">Bienvenido al Sistema de Consulta</h1>
+
+            <div style="width:300px; margin:auto; margin-top:50px;">
+                <p:commandButton value="Ver Unidades de Aprendizaje"
+                                 action="unidades.xhtml?faces-redirect=true"
+                                 style="width:100%;" />
+            </div>
+        </h:body>
+        </html> -->
 

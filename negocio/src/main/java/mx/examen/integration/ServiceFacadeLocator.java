@@ -1,28 +1,15 @@
 package mx.examen.integration;
 
-import mx.examen.facade.FacadeAlumno;
-import mx.examen.facade.FacadeUsuario;
+import mx.examen.facade.FacadeUnidadAprendizaje;
 
 public class ServiceFacadeLocator {
 
-    private static FacadeAlumno facadeAlumno;
-    private static FacadeUsuario facadeUsuario;
+    private static FacadeUnidadAprendizaje facadeUnidad;
 
-    public static FacadeAlumno getInstanceFacadeAlumno() {
-        if (facadeAlumno == null) {
-            facadeAlumno = new FacadeAlumno();
-            return facadeAlumno;
-        } else {
-            return facadeAlumno;
+    public static FacadeUnidadAprendizaje getInstanceFacadeUnidadAprendizaje() {
+        if (facadeUnidad == null) {
+            facadeUnidad = new FacadeUnidadAprendizaje();
         }
-    }
-
-    public static FacadeUsuario getInstanceFacadeUsuario() {
-        if (facadeUsuario == null) {
-            facadeUsuario = new FacadeUsuario();
-            return facadeUsuario;
-        } else {
-            return facadeUsuario;
-        }
+        return facadeUnidad;
     }
 }
